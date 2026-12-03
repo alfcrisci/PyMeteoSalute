@@ -1,3 +1,5 @@
+# PyMeteoSalute <img src="docs/logo.png" align="right" height="139" alt="PyMeteoSalute logo" />
+
 PyMeteoSalute
 =============
 
