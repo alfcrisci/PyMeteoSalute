@@ -1,5 +1,7 @@
 # PyMeteoSalute <img src="docs/logo.png" align="right" height="139" alt="PyMeteoSalute logo" />
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746568.svg)](https://doi.org/10.5281/zenodo.24746568)
+
 PyMeteoSalute
 =============
 
